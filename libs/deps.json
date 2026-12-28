@@ -1,0 +1,436 @@
+[
+ {
+  "group": "androidx.activity",
+  "artifact": "activity",
+  "version": "1.6.0",
+  "file": "activity-1.6.0.aar",
+  "size": 111229
+ },
+ {
+  "group": "androidx.annotation",
+  "artifact": "annotation",
+  "version": "1.3.0",
+  "file": "annotation-1.3.0.jar",
+  "size": 31705
+ },
+ {
+  "group": "androidx.annotation",
+  "artifact": "annotation-experimental",
+  "version": "1.3.0",
+  "file": "annotation-experimental-1.3.0.aar",
+  "size": 36019
+ },
+ {
+  "group": "androidx.appcompat",
+  "artifact": "appcompat",
+  "version": "1.6.1",
+  "file": "appcompat-1.6.1.aar",
+  "size": 1135853
+ },
+ {
+  "group": "androidx.arch.core",
+  "artifact": "core-common",
+  "version": "2.1.0",
+  "file": "core-common-2.1.0.jar",
+  "size": 11257
+ },
+ {
+  "group": "androidx.arch.core",
+  "artifact": "core-runtime",
+  "version": "2.1.0",
+  "file": "core-runtime-2.1.0.aar",
+  "size": 6059
+ },
+ {
+  "group": "androidx.asynclayoutinflater",
+  "artifact": "asynclayoutinflater",
+  "version": "1.0.0",
+  "file": "asynclayoutinflater-1.0.0.aar",
+  "size": 7826
+ },
+ {
+  "group": "androidx.collection",
+  "artifact": "collection",
+  "version": "1.1.0",
+  "file": "collection-1.1.0.jar",
+  "size": 42953
+ },
+ {
+  "group": "androidx.concurrent",
+  "artifact": "concurrent-futures",
+  "version": "1.0.0",
+  "file": "concurrent-futures-1.0.0.jar",
+  "size": 25895
+ },
+ {
+  "group": "androidx.coordinatorlayout",
+  "artifact": "coordinatorlayout",
+  "version": "1.0.0",
+  "file": "coordinatorlayout-1.0.0.aar",
+  "size": 44222
+ },
+ {
+  "group": "androidx.core",
+  "artifact": "core",
+  "version": "1.9.0",
+  "file": "core-1.9.0.aar",
+  "size": 1115684
+ },
+ {
+  "group": "androidx.core",
+  "artifact": "core-ktx",
+  "version": "1.8.0",
+  "file": "core-ktx-1.8.0.aar",
+  "size": 177796
+ },
+ {
+  "group": "androidx.cursoradapter",
+  "artifact": "cursoradapter",
+  "version": "1.0.0",
+  "file": "cursoradapter-1.0.0.aar",
+  "size": 10591
+ },
+ {
+  "group": "androidx.customview",
+  "artifact": "customview",
+  "version": "1.0.0",
+  "file": "customview-1.0.0.aar",
+  "size": 33238
+ },
+ {
+  "group": "androidx.documentfile",
+  "artifact": "documentfile",
+  "version": "1.0.0",
+  "file": "documentfile-1.0.0.aar",
+  "size": 11221
+ },
+ {
+  "group": "androidx.drawerlayout",
+  "artifact": "drawerlayout",
+  "version": "1.0.0",
+  "file": "drawerlayout-1.0.0.aar",
+  "size": 32470
+ },
+ {
+  "group": "androidx.emoji2",
+  "artifact": "emoji2",
+  "version": "1.2.0",
+  "file": "emoji2-1.2.0.aar",
+  "size": 134505
+ },
+ {
+  "group": "androidx.emoji2",
+  "artifact": "emoji2-views-helper",
+  "version": "1.2.0",
+  "file": "emoji2-views-helper-1.2.0.aar",
+  "size": 21917
+ },
+ {
+  "group": "androidx.fragment",
+  "artifact": "fragment",
+  "version": "1.3.6",
+  "file": "fragment-1.3.6.aar",
+  "size": 298197
+ },
+ {
+  "group": "androidx.interpolator",
+  "artifact": "interpolator",
+  "version": "1.0.0",
+  "file": "interpolator-1.0.0.aar",
+  "size": 7669
+ },
+ {
+  "group": "androidx.legacy",
+  "artifact": "legacy-support-core-ui",
+  "version": "1.0.0",
+  "file": "legacy-support-core-ui-1.0.0.aar",
+  "size": 11309
+ },
+ {
+  "group": "androidx.legacy",
+  "artifact": "legacy-support-core-utils",
+  "version": "1.0.0",
+  "file": "legacy-support-core-utils-1.0.0.aar",
+  "size": 4104
+ },
+ {
+  "group": "androidx.lifecycle",
+  "artifact": "lifecycle-common",
+  "version": "2.4.0",
+  "file": "lifecycle-common-2.4.0.jar",
+  "size": 24230
+ },
+ {
+  "group": "androidx.lifecycle",
+  "artifact": "lifecycle-livedata",
+  "version": "2.0.0",
+  "file": "lifecycle-livedata-2.0.0.aar",
+  "size": 9431
+ },
+ {
+  "group": "androidx.lifecycle",
+  "artifact": "lifecycle-livedata-core",
+  "version": "2.3.1",
+  "file": "lifecycle-livedata-core-2.3.1.aar",
+  "size": 8868
+ },
+ {
+  "group": "androidx.lifecycle",
+  "artifact": "lifecycle-process",
+  "version": "2.4.1",
+  "file": "lifecycle-process-2.4.1.aar",
+  "size": 9331
+ },
+ {
+  "group": "androidx.lifecycle",
+  "artifact": "lifecycle-runtime",
+  "version": "2.5.1",
+  "file": "lifecycle-runtime-2.5.1.aar",
+  "size": 12288
+ },
+ {
+  "group": "androidx.lifecycle",
+  "artifact": "lifecycle-viewmodel",
+  "version": "2.5.1",
+  "file": "lifecycle-viewmodel-2.5.1.aar",
+  "size": 34830
+ },
+ {
+  "group": "androidx.lifecycle",
+  "artifact": "lifecycle-viewmodel-savedstate",
+  "version": "2.5.1",
+  "file": "lifecycle-viewmodel-savedstate-2.5.1.aar",
+  "size": 34933
+ },
+ {
+  "group": "androidx.loader",
+  "artifact": "loader",
+  "version": "1.0.0",
+  "file": "loader-1.0.0.aar",
+  "size": 33445
+ },
+ {
+  "group": "androidx.localbroadcastmanager",
+  "artifact": "localbroadcastmanager",
+  "version": "1.0.0",
+  "file": "localbroadcastmanager-1.0.0.aar",
+  "size": 6808
+ },
+ {
+  "group": "androidx.print",
+  "artifact": "print",
+  "version": "1.0.0",
+  "file": "print-1.0.0.aar",
+  "size": 15782
+ },
+ {
+  "group": "androidx.resourceinspection",
+  "artifact": "resourceinspection-annotation",
+  "version": "1.0.1",
+  "file": "resourceinspection-annotation-1.0.1.jar",
+  "size": 2336
+ },
+ {
+  "group": "androidx.savedstate",
+  "artifact": "savedstate",
+  "version": "1.2.0",
+  "file": "savedstate-1.2.0.aar",
+  "size": 19326
+ },
+ {
+  "group": "androidx.slidingpanelayout",
+  "artifact": "slidingpanelayout",
+  "version": "1.0.0",
+  "file": "slidingpanelayout-1.0.0.aar",
+  "size": 23503
+ },
+ {
+  "group": "androidx.startup",
+  "artifact": "startup-runtime",
+  "version": "1.1.1",
+  "file": "startup-runtime-1.1.1.aar",
+  "size": 19371
+ },
+ {
+  "group": "androidx.swiperefreshlayout",
+  "artifact": "swiperefreshlayout",
+  "version": "1.0.0",
+  "file": "swiperefreshlayout-1.0.0.aar",
+  "size": 32883
+ },
+ {
+  "group": "androidx.tracing",
+  "artifact": "tracing",
+  "version": "1.0.0",
+  "file": "tracing-1.0.0.aar",
+  "size": 4444
+ },
+ {
+  "group": "androidx.versionedparcelable",
+  "artifact": "versionedparcelable",
+  "version": "1.1.1",
+  "file": "versionedparcelable-1.1.1.aar",
+  "size": 31061
+ },
+ {
+  "group": "androidx.viewpager",
+  "artifact": "viewpager",
+  "version": "1.0.0",
+  "file": "viewpager-1.0.0.aar",
+  "size": 53513
+ },
+ {
+  "group": "com.google.android.datatransport",
+  "artifact": "transport-api",
+  "version": "2.2.1",
+  "file": "transport-api-2.2.1.aar",
+  "size": 4879
+ },
+ {
+  "group": "com.google.android.datatransport",
+  "artifact": "transport-backend-cct",
+  "version": "2.3.3",
+  "file": "transport-backend-cct-2.3.3.aar",
+  "size": 35697
+ },
+ {
+  "group": "com.google.android.datatransport",
+  "artifact": "transport-runtime",
+  "version": "2.2.6",
+  "file": "transport-runtime-2.2.6.aar",
+  "size": 97859
+ },
+ {
+  "group": "com.google.android.gms",
+  "artifact": "play-services-base",
+  "version": "18.5.0",
+  "file": "play-services-base-18.5.0.aar",
+  "size": 439602
+ },
+ {
+  "group": "com.google.android.gms",
+  "artifact": "play-services-basement",
+  "version": "18.4.0",
+  "file": "play-services-basement-18.4.0.aar",
+  "size": 286283
+ },
+ {
+  "group": "com.google.android.gms",
+  "artifact": "play-services-tasks",
+  "version": "18.2.0",
+  "file": "play-services-tasks-18.2.0.aar",
+  "size": 80343
+ },
+ {
+  "group": "com.google.firebase",
+  "artifact": "firebase-annotations",
+  "version": "16.0.0",
+  "file": "firebase-annotations-16.0.0.jar",
+  "size": 921
+ },
+ {
+  "group": "com.google.firebase",
+  "artifact": "firebase-components",
+  "version": "16.1.0",
+  "file": "firebase-components-16.1.0.aar",
+  "size": 30176
+ },
+ {
+  "group": "com.google.firebase",
+  "artifact": "firebase-encoders",
+  "version": "16.1.0",
+  "file": "firebase-encoders-16.1.0.jar",
+  "size": 17847
+ },
+ {
+  "group": "com.google.firebase",
+  "artifact": "firebase-encoders-json",
+  "version": "17.1.0",
+  "file": "firebase-encoders-json-17.1.0.aar",
+  "size": 9451
+ },
+ {
+  "group": "com.google.guava",
+  "artifact": "listenablefuture",
+  "version": "1.0",
+  "file": "listenablefuture-1.0.jar",
+  "size": 3149
+ },
+ {
+  "group": "com.google.mlkit",
+  "artifact": "common",
+  "version": "18.11.0",
+  "file": "common-18.11.0.aar",
+  "size": 434066
+ },
+ {
+  "group": "com.google.mlkit",
+  "artifact": "translate",
+  "version": "17.0.3",
+  "file": "translate-17.0.3.aar",
+  "size": 27684160
+ },
+ {
+  "group": "com.squareup.okhttp3",
+  "artifact": "okhttp",
+  "version": "3.0.0",
+  "file": "okhttp-3.0.0.jar",
+  "size": 330198
+ },
+ {
+  "group": "javax.inject",
+  "artifact": "javax.inject",
+  "version": "1",
+  "file": "javax.inject-1.jar",
+  "size": 2497
+ },
+ {
+  "group": "org.jetbrains",
+  "artifact": "annotations",
+  "version": "13.0",
+  "file": "annotations-13.0.jar",
+  "size": 17536
+ },
+ {
+  "group": "org.jetbrains.kotlin",
+  "artifact": "kotlin-stdlib",
+  "version": "1.7.10",
+  "file": "kotlin-stdlib-1.7.10.jar",
+  "size": 1524620
+ },
+ {
+  "group": "org.jetbrains.kotlin",
+  "artifact": "kotlin-stdlib-common",
+  "version": "1.7.10",
+  "file": "kotlin-stdlib-common-1.7.10.jar",
+  "size": 198936
+ },
+ {
+  "group": "org.jetbrains.kotlin",
+  "artifact": "kotlin-stdlib-jdk7",
+  "version": "1.6.0",
+  "file": "kotlin-stdlib-jdk7-1.6.0.jar",
+  "size": 22357
+ },
+ {
+  "group": "org.jetbrains.kotlin",
+  "artifact": "kotlin-stdlib-jdk8",
+  "version": "1.6.0",
+  "file": "kotlin-stdlib-jdk8-1.6.0.jar",
+  "size": 16201
+ },
+ {
+  "group": "org.jetbrains.kotlinx",
+  "artifact": "kotlinx-coroutines-android",
+  "version": "1.6.1",
+  "file": "kotlinx-coroutines-android-1.6.1.jar",
+  "size": 19515
+ },
+ {
+  "group": "org.jetbrains.kotlinx",
+  "artifact": "kotlinx-coroutines-core-jvm",
+  "version": "1.6.1",
+  "file": "kotlinx-coroutines-core-jvm-1.6.1.jar",
+  "size": 1492143
+ }
+]
